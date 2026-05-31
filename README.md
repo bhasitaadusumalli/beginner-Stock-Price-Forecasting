@@ -1,2 +1,24 @@
-# beginner-Stock-Price-Forecasting
-"A beginner Python stock forecasting script using Moving Average, Linear Regression &amp; Exponential Smoothing. Downloads real data via yfinance, plots all three forecasts with uncertainty bands, and back-tests accuracy with MAE &amp; RMSE. Includes simulated data fallback. Fully commented for easy learning."
+# Stock Price Forecasting
+
+## Description
+
+This project predicts future stock prices using Machine Learning techniques and historical stock market data. The model analyzes past trends and patterns to forecast potential future prices.
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-learn
+
+## Features
+
+* Data preprocessing
+* Stock trend visualization
+* Price prediction
+* Model evaluation
+
+## Conclusion
+
+This project demonstrates how Machine Learning can be applied to financial data for stock price forecasting and trend analysis.
